@@ -15,4 +15,5 @@ Problem-solving takeaways from https://www.freecodecamp.org/news/how-to-think-li
 - once the answer is identified, ask how _that_ will work until you get to the core of the solution 
 
 <img src="https://i.kym-cdn.com/entries/icons/original/000/022/978/yNlQWRM.jpg" alt="ythomeme" width="200"/>  
+
 Credit: [https://knowyourmeme.com/memes/y-tho](https://knowyourmeme.com/memes/y-tho)
