@@ -1,4 +1,4 @@
-*Test Driven Development (TDD) Process*
+**Test Driven Development (TDD) Process**
 - write your tests for the code to be written first and confirm that they are all failing (red) since the code doesn't exist yet
 - write the code to align with passing the tests and confirm that it passes (green)
 - apply DRY principles to the code to simplify it and make if more efficient (if needed)
